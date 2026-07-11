@@ -25,7 +25,7 @@ jobs:
       VALIDATE_YAML_PRETTIER: false
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Run super-linter
         uses: github/super-linter@v7
